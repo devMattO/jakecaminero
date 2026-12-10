@@ -42,7 +42,7 @@
   ],
   "yr": "2026",
   "id": "nova-cloudform",
-  "selected": false,
+  "selected": true,
   "roles": [
     "stills",
     "cd"
