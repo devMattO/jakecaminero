@@ -1,0 +1,28 @@
+{
+  "loc": "Long Beach, CA",
+  "del": [
+    "Stills"
+  ],
+  "client": "so sentimental",
+  "date": "December 10, 2026",
+  "desc": "Imagery of the the new space for so sentimental coffee.",
+  "t": "so sentimental",
+  "images": {
+    "main": "/content/media/so-sentimental-opening/dscf7292_grained.jpg",
+    "gallery": [
+      "/content/media/so-sentimental-opening/dscf7307_grained.jpg"
+    ]
+  },
+  "tags": [
+    "Photography",
+    "Hospitality",
+    "Food & Drink",
+    "Editorial"
+  ],
+  "yr": "2026",
+  "id": "so-sentimental-opening",
+  "selected": true,
+  "roles": [
+    "stills"
+  ]
+}
